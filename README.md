@@ -15,6 +15,12 @@
 2. `index.html` をブラウザで開きます
 3. 画面をタップするか Space キーを押してプレイします
 
+### 公開 URL
+
+GitHub Pages で公開済みです。
+
+- https://aoshiokazaki.github.io/vscode-1/
+
 ### 例
 
 - Windows: `index.html` をダブルクリック
